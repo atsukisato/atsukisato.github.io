@@ -1,0 +1,13 @@
+{
+  "title": "Fast Partitioned Learned Bloom Filter",
+  "authors": "Atsuki Sato, Yusuke Matsui",
+  "highlightedAuthor": "Atsuki Sato",
+  "venue": "NeurIPS 2023 (Poster)",
+  "image": "image.jpg",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/7b2e844c52349134268e819a9b56b9e8-Abstract-Conference.html",
+  "links": [
+    { "label": "Code", "url": "https://github.com/atsukisato/FastPLBF" },
+    { "label": "arXiv", "url": "https://arxiv.org/abs/2306.02846" }
+  ],
+  "description": "We propose Fast PLBF and Fast PLBF++, two methods that significantly reduce the construction time of Partitioned Learned Bloom Filter while maintaining the excellent memory efficiency."
+}

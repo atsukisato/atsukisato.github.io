@@ -1,0 +1,12 @@
+{
+  "title": "Fast Construction of Partitioned Learned Bloom Filter with Theoretical Guarantees",
+  "authors": "Atsuki Sato, Yusuke Matsui",
+  "highlightedAuthor": "Atsuki Sato",
+  "venue": "arXiv 2024",
+  "image": "image.jpg",
+  "url": "https://arxiv.org/abs/2410.13278",
+  "links": [
+    { "label": "arXiv", "url": "https://arxiv.org/abs/2410.13278" }
+  ],
+  "description": "We propose fast PLBF, fast PLBF++, and fast PLBF#, which significantly reduce the original PLBF's O(N<sup>3</sup>k) construction time to O(N<sup>2</sup>k), O(NklogN), and O(Nklogk), respectively."
+}

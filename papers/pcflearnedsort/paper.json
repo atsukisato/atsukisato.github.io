@@ -1,0 +1,14 @@
+{
+  "title": "PCF Learned Sort: a Learning Augmented Sort Algorithm with O(nloglogn) Expected Complexity",
+  "authors": "Atsuki Sato, Yusuke Matsui",
+  "highlightedAuthor": "Atsuki Sato",
+  "venue": "TMLR 2025 (Featured Certification)",
+  "image": "image.jpg",
+  "url": "https://openreview.net/forum?id=wVkb8WHbvR",
+  "links": [
+    { "label": "OpenReview", "url": "https://openreview.net/forum?id=wVkb8WHbvR" },
+    { "label": "Code", "url": "https://github.com/atsukisato/PCF_Learned_Sort" },
+    { "label": "arXiv", "url": "https://arxiv.org/abs/2405.07122" }
+  ],
+  "description": "We propose PCF Learned Sort, the first learning-augmented sort algorithm with provable O(nloglogn) expected complexity under mild distributional assumptions."
+}

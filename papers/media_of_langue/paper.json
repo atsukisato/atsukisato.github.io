@@ -1,0 +1,13 @@
+{
+  "title": "Media of Langue: Exploring Word Translation Network",
+  "authors": "Goki Muramoto, Atsuki Sato, Takayoshi Koyama",
+  "highlightedAuthor": "Atsuki Sato",
+  "venue": "NAACL 2025 (Findings)",
+  "image": "image.jpg",
+  "url": "https://aclanthology.org/2025.findings-naacl.387/",
+  "links": [
+    { "label": "Website", "url": "https://www.media-of-langue.org/" },
+    { "label": "arXiv", "url": "https://arxiv.org/abs/2309.08609" }
+  ],
+  "description": "We discover the massive network formed by chains of translations as Word Translation Network, and propose Word Translation Map as a novel interface for exploring this network."
+}

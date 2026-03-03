@@ -1,0 +1,14 @@
+{
+  "title": "WebChoreArena: Evaluating Web Browsing Agents on Realistic Tedious Web Tasks",
+  "authors": "Atsuyuki Miyai, Zaiying Zhao, Kazuki Egashira, Atsuki Sato, Tatsumi Sunada, Shota Onohara, Hiromasa Yamanishi, Mashiro Toyooka, Kunato Nishina, Ryoma Maeda, Kiyoharu Aizawa, Toshihiko Yamasaki",
+  "highlightedAuthor": "Atsuki Sato",
+  "venue": "arXiv 2025",
+  "image": "image.jpg",
+  "url": "https://webchorearena.github.io/",
+  "links": [
+    { "label": "Project Page", "url": "https://webchorearena.github.io/" },
+    { "label": "arXiv", "url": "https://arxiv.org/abs/2507.08333" },
+    { "label": "Code", "url": "https://github.com/WebChoreArena/WebChoreArena" }
+  ],
+  "description": "WebChoreArena extends WebArena by introducing more complex and labor-intensive tasks, pushing the boundaries of agent capabilities."
+}

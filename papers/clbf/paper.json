@@ -1,0 +1,12 @@
+{
+  "title": "Cascaded Learned Bloom Filter for Optimal Model-Filter Size Balance and Fast Rejection",
+  "authors": "Atsuki Sato, Yusuke Matsui",
+  "highlightedAuthor": "Atsuki Sato",
+  "venue": "arXiv 2025",
+  "image": "image.jpg",
+  "url": "https://arxiv.org/abs/2502.03696",
+  "links": [
+    { "label": "arXiv", "url": "https://arxiv.org/abs/2502.03696" }
+  ],
+  "description": "We propose CLBF, a cascaded learned Bloom filter that optimally balances model and filter sizes while minimizing reject time, achieving up to 24% memory savings and 14x faster rejection."
+}
