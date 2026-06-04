@@ -31,21 +31,25 @@ async function loadPublications() {
 function createPaperRow(paperId, paper) {
   const tr = document.createElement('tr');
 
-  const imagePath = `papers/${paperId}/${paper.image}`;
+  const hasImage = Boolean(paper.image);
+  const imagePath = hasImage ? `papers/${paperId}/${paper.image}` : '';
   const authorsHtml = formatAuthors(paper.authors, paper.highlightedAuthor);
   const linksHtml = paper.links.map(link => 
     `<a href="${escapeHtml(link.url)}">${escapeHtml(link.label)}</a>`
   ).join(' / ');
 
-  tr.innerHTML = `
+  const imageCell = hasImage ? `
     <td style="padding:16px;width:20%;vertical-align:middle">
       <a href="${escapeHtml(paper.url)}">
         <div class="one">
           <div class="two" id="${paperId}_image"><img src="${escapeHtml(imagePath)}" width="100%"></div>
         </div>
       </a>
-    </td>
-    <td style="padding:8px;width:80%;vertical-align:middle">
+    </td>` : '';
+
+  tr.innerHTML = `
+    ${imageCell}
+    <td style="padding:8px;width:${hasImage ? '80%' : '100%'};vertical-align:middle">
       <a href="${escapeHtml(paper.url)}">
         <span class="papertitle">${escapeHtml(paper.title)}</span>
       </a>

@@ -1,0 +1,12 @@
+{
+  "title": "Index2Sort: Sorting Algorithm Using Static Index Structure",
+  "authors": "Atsuki Sato, Yusuke Matsui",
+  "highlightedAuthor": "Atsuki Sato",
+  "venue": "TMLR 2026",
+  "image": "index2sort.jpg",
+  "url": "https://openreview.net/forum?id=YUmVxjMhpm",
+  "links": [
+    { "label": "OpenReview", "url": "https://openreview.net/forum?id=YUmVxjMhpm" }
+  ],
+  "description": "We introduce Index2Sort, a general framework for deriving sorting algorithms from static indexes. The computational guarantees of the index transfer directly to Index2Sort, yielding expected O(n) complexity when using a state-of-the-art learned index."
+}
