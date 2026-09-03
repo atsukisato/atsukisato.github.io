@@ -1,0 +1,13 @@
+{
+  "title": "Poisoning Attacks on the PGM-index",
+  "authors": "Atsuki Sato, Martin Aumüller, Yusuke Matsui",
+  "highlightedAuthor": "Atsuki Sato",
+  "venue": "arXiv 2026",
+  "image": "image.jpg",
+  "url": "https://arxiv.org/abs/2609.02328",
+  "links": [
+    { "label": "arXiv", "url": "https://arxiv.org/abs/2609.02328" },
+    { "label": "Code", "url": "https://github.com/atsukisato/pgm-attack" }
+  ],
+  "description": "We propose PGM-attack, an efficient poisoning attack that inflates the number of segments in the PGM-index by up to 120x with only 10% adversarial keys, revealing an intrinsic vulnerability of optimal piecewise linear approximations."
+}
