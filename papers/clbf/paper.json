@@ -6,7 +6,8 @@
   "image": "image.jpg",
   "url": "https://arxiv.org/abs/2502.03696",
   "links": [
-    { "label": "arXiv", "url": "https://arxiv.org/abs/2502.03696" }
+    { "label": "arXiv", "url": "https://arxiv.org/abs/2502.03696" },
+    { "label": "Code", "url": "https://github.com/atsukisato/CascadedLBF" }
   ],
   "description": "We propose CLBF, a cascaded learned Bloom filter that optimally balances model and filter sizes while minimizing reject time, achieving up to 24% memory savings and 14x faster rejection."
 }

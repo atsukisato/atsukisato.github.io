@@ -6,7 +6,8 @@
   "image": "image.jpg",
   "url": "https://arxiv.org/abs/2603.00537",
   "links": [
-    { "label": "arXiv", "url": "https://arxiv.org/abs/2603.00537" }
+    { "label": "arXiv", "url": "https://arxiv.org/abs/2603.00537" },
+    { "label": "Code", "url": "https://github.com/atsukisato/PoisoningAttacksOnLinearRegressionOverCDF" }
   ],
   "description": "We provide a rigorous theory of poisoning attacks on CDF-based linear regression, characterizing optimal attacks and deriving a tight upper bound on the attack impact."
 }
