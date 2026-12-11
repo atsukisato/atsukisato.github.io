@@ -16,8 +16,7 @@ async function loadPublications() {
       const paperResponse = await fetch(paperUrl);
       const paper = await paperResponse.json();
 
-      const row = createPaperRow(paperId, paper);
-      papersContainer.appendChild(row);
+      papersContainer.appendChild(createPublication(paperId, paper));
     }
   } catch (error) {
     const isFileProtocol = window.location.protocol === 'file:';
@@ -28,44 +27,30 @@ async function loadPublications() {
   }
 }
 
-function createPaperRow(paperId, paper) {
-  const tr = document.createElement('tr');
-
-  const hasImage = Boolean(paper.image);
-  const imagePath = hasImage ? `papers/${paperId}/${paper.image}` : '';
-  const authorsHtml = formatAuthors(paper.authors, paper.highlightedAuthor);
-  const linksHtml = paper.links.map(link => 
+function createPublication(paperId, paper) {
+  const article = document.createElement('article');
+  article.className = paper.image ? 'paper' : 'paper no-image';
+  const url = escapeHtml(paper.url);
+  const title = escapeHtml(paper.title);
+  const authors = formatAuthors(paper.authors, paper.highlightedAuthor);
+  const links = paper.links.map(link =>
     `<a href="${escapeHtml(link.url)}">${escapeHtml(link.label)}</a>`
-  ).join(' / ');
+  ).join(' ');
 
-  const imageCell = hasImage ? `
-    <td style="padding:16px;width:20%;vertical-align:middle">
-      <a href="${escapeHtml(paper.url)}">
-        <div class="one">
-          <div class="two" id="${paperId}_image"><img src="${escapeHtml(imagePath)}" width="100%"></div>
-        </div>
-      </a>
-    </td>` : '';
+  const thumbnail = paper.image ? `
+    <a class="paper-image" href="${url}" aria-label="${title}">
+      <img src="papers/${escapeHtml(paperId)}/${escapeHtml(paper.image)}" alt="" loading="lazy">
+    </a>` : '';
 
-  tr.innerHTML = `
-    ${imageCell}
-    <td style="padding:8px;width:${hasImage ? '80%' : '100%'};vertical-align:middle">
-      <a href="${escapeHtml(paper.url)}">
-        <span class="papertitle">${escapeHtml(paper.title)}</span>
-      </a>
-      <br>
-      ${authorsHtml}
-      <br>
-      <em>${escapeHtml(paper.venue)}</em>,
-      <br>
-      ${linksHtml}
-      <p>
-        ${paper.description}
-      </p>
-    </td>
+  article.innerHTML = `
+    ${thumbnail}
+    <h3><a href="${url}">${title}</a></h3>
+    <p class="paper-authors">${authors}</p>
+    <p class="paper-venue">${escapeHtml(paper.venue)}</p>
+    <p class="paper-summary">${paper.description}</p>
+    <div class="paper-links">${links}</div>
   `;
-
-  return tr;
+  return article;
 }
 
 function formatAuthors(authorsStr, highlightedAuthor) {
@@ -83,7 +68,7 @@ function formatAuthors(authorsStr, highlightedAuthor) {
 function escapeHtml(text) {
   const div = document.createElement('div');
   div.textContent = text;
-  return div.innerHTML;
+  return div.innerHTML.replace(/"/g, '&quot;');
 }
 
 document.addEventListener('DOMContentLoaded', loadPublications);

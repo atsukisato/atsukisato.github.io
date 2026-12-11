@@ -1,55 +1,108 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
+    <meta charset="utf-8">
     <title>Atsuki Sato</title>
-
     <meta name="author" content="Atsuki Sato">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
-
+    <link rel="icon" href="images/favicon/favicon.ico">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="js/papers.js" defer></script>
   </head>
-
   <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <p class="name" style="text-align: center;">
-                  Atsuki Sato (佐藤 篤樹)
-                </p>
-                <p>
-                  I am a second-year Ph.D. student at the <a href="https://yusukematsui.me/index.html">Matsui Lab</a> in the Graduate School of Information Science and Technology, The University of Tokyo.<br>
-                  My research focuses on developing learning-augmented data structures and algorithms, aiming to enhance computational efficiency and provide robust theoretical guarantees.
-                </p>
-                <p style="text-align:center">
-                  <a href="mailto:a_sato@hal.t.u-tokyo.ac.jp">Email</a> &nbsp;/&nbsp;
-                  <a href="cv/main.pdf">CV</a> &nbsp;/&nbsp;
-                  <a href="https://scholar.google.com/citations?user=SRNxWjMAAAAJ">Google Scholar</a> &nbsp;/&nbsp;
-                  <a href="https://github.com/atsukisato">Github</a>
-                </p>
-              </td>
-              <td style="padding:2.5%;width:37%;max-width:37%">
-                <img style="width:100%;max-width:100%;object-fit: cover; border-radius: 50%;" alt="profile photo" src="images/profile.jpg">
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:16px;width:100%;vertical-align:middle">
-                <h2>Publications</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody id="papers-container">
-          </tbody></table>
-        </td>
-      </tr>
-    </tbody></table>
-    <script src="js/papers.js"></script>
+    <header class="site-header">
+      <nav class="section-nav" aria-label="Page sections">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#awards">Awards</a>
+        <a href="#funding">Funding</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" class="profile" aria-labelledby="profile-name">
+        <img class="portrait" src="images/profile.jpg" alt="Atsuki Sato" width="300" height="300">
+        <div class="profile-text">
+          <h1 id="profile-name">Atsuki Sato <span lang="ja">佐藤 篤樹</span></h1>
+          <p>I am a second-year Ph.D. student at the <a href="https://yusukematsui.me/index.html">Matsui Lab</a> in the Graduate School of Information Science and Technology, The University of Tokyo.</p>
+          <p>My research focuses on developing learning-augmented data structures and algorithms, aiming to enhance computational efficiency and provide robust theoretical guarantees.</p>
+          <ul class="profile-links" aria-label="Contact and profiles">
+            <li><span><img src="images/icons/email.svg" alt="">a_sato(at)hal.t.u-tokyo.ac.jp</span></li>
+            <li><a href="cv/main.pdf"><img src="images/icons/cv.svg" alt="">CV</a></li>
+            <li><a href="https://scholar.google.com/citations?user=SRNxWjMAAAAJ"><img src="images/icons/scholar.svg" alt="">Google Scholar</a></li>
+            <li><a href="https://github.com/atsukisato"><img src="images/icons/github.svg" alt="">GitHub</a></li>
+            <li><a href="https://orcid.org/0009-0001-5366-4842" rel="me"><img src="images/icons/orcid.svg" alt="">ORCID</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="publications">
+        <h2>Publications</h2>
+        <div id="papers-container"></div>
+        <noscript>See my <a href="cv/main.pdf">CV</a> for selected publications.</noscript>
+      </section>
+
+      <section id="awards">
+        <h2>Awards</h2>
+        <ul class="records">
+          <li>
+            <time datetime="2026">2026</time>
+            <div>
+              <a lang="ja" href="https://ibisml.org/ibis2026/awards/">IBIS2026 学生優秀プレゼンテーション賞</a>
+              <p>(Excellent Student Presentation Award)</p>
+              <p lang="ja">累積分布関数上の線形回帰に対するポイズニング攻撃の数学的基礎</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2025">2025</time>
+            <div><a href="https://openreview.net/forum?id=wVkb8WHbvR">TMLR Featured Certification</a>
+              <p>PCF Learned Sort</p></div>
+          </li>
+          <li>
+            <time datetime="2025">2025</time>
+            <div>
+              <span lang="ja">東京大学大学院 情報理工学系研究科 電子情報学専攻 専攻長賞</span>
+              <p>(Department Chair’s Award for Master’s Thesis, Department of Information and Communication Engineering, The University of Tokyo)</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2023">2023</time>
+            <div>
+              <a lang="ja" href="https://www.ieice.org/eng_r/awards/2023/young_researchers_award.html">電子情報通信学会 学術奨励賞</a>
+              <p>(IEICE Young Researcher’s Award)</p>
+              <p>Fast Partitioned Learned Bloom Filter</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2023">2023</time>
+            <div>
+              <a lang="ja" href="https://www.toukei-kentei.jp/hubfs/files/past/pbt/pbt_exc202311.pdf#page=2">統計検定 1級「統計応用」最優秀成績賞</a>
+              <p>(Best Performance Award, Japan Statistical Society Certificate, Grade 1 in Applied Statistics)</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2023">2023</time>
+            <div>
+              <span lang="ja">東京大学 工学部 電子情報工学科・電気電子工学科 優秀卒業論文賞</span>
+              <p>(Best Bachelor Thesis Award from the Department of Information and Communication Engineering and Department of Electrical and Electronic Engineering, The University of Tokyo)</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="funding">
+        <h2>Competitive Research Funds</h2>
+        <ul class="records">
+          <li>
+            <span class="period"><time datetime="2025-04">Apr 2025</time> – <time datetime="2028-03">Mar 2028</time></span>
+            <div>
+              <a lang="ja" href="https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-25KJ0754/">日本学術振興会 科学研究費助成事業 特別研究員奨励費（DC1）</a>
+              <p>(Grant-in-Aid for JSPS Fellows, DC1)</p>
+              <p>Principal investigator · JSPS KAKENHI 25KJ0754</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
   </body>
 </html>
