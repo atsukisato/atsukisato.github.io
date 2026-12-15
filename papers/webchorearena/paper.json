@@ -7,7 +7,7 @@
   "url": "https://webchorearena.github.io/",
   "links": [
     { "label": "Project Page", "url": "https://webchorearena.github.io/" },
-    { "label": "arXiv", "url": "https://arxiv.org/abs/2507.08333" },
+    { "label": "arXiv", "url": "https://arxiv.org/abs/2506.01952" },
     { "label": "Code", "url": "https://github.com/WebChoreArena/WebChoreArena" }
   ],
   "description": "WebChoreArena extends WebArena by introducing more complex and labor-intensive tasks, pushing the boundaries of agent capabilities."
