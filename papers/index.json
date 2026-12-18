@@ -1,11 +1,11 @@
 [
-  "pgm_attack",
-  "index2sort",
-  "poisoning_linear_cdf",
-  "webchorearena",
-  "media_of_langue",
   "clbf",
   "fastplbf2",
+  "index2sort",
+  "poisoning_linear_cdf",
   "pcflearnedsort",
-  "fastplbf"
+  "fastplbf",
+  "webchorearena",
+  "media_of_langue",
+  "pgm_attack"
 ]
