@@ -1,0 +1,119 @@
+\documentclass[letterpaper,10pt]{article}
+\usepackage[margin=0.55in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Atsuki Sato -- Curriculum Vitae}, pdfauthor={Atsuki Sato}}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+\setlist[itemize]{leftmargin=*, nosep}
+
+% Paper link, title, venue, and authors.
+\newcommand{\publication}[4]{%
+  \href{#1}{#2}\hfill\mbox{\textbf{#3}}\\*
+  {\small\hspace*{1em}#4\par}
+}
+
+\begin{document}
+
+{\centering
+{\LARGE \textbf{Atsuki Sato}}\\[2pt]
+Ph.D. Student, Graduate School of Information Science and Technology, The University of Tokyo\\
+\href{mailto:a_sato@hal.t.u-tokyo.ac.jp}{a\_sato@hal.t.u-tokyo.ac.jp} \quad\textbar\quad
+\href{https://atsukisato.github.io/}{atsukisato.github.io} \quad\textbar\quad
+\href{https://github.com/atsukisato}{github.com/atsukisato} \quad\textbar\quad
+\href{https://scholar.google.com/citations?user=SRNxWjMAAAAJ}{Google Scholar} \quad\textbar\quad
+\href{https://orcid.org/0009-0001-5366-4842}{ORCID}\par}
+
+\section*{Research Interests}
+I study the efficiency and robustness of learning-augmented algorithms and data structures, especially learned indexes for databases.
+
+\section*{Education}
+\textbf{The University of Tokyo} \hfill Tokyo, Japan\\
+Ph.D. Student, Graduate School of Information Science and Technology \hfill Apr. 2025 -- Present\\
+M.S. in Information and Communication Engineering \hfill Apr. 2023 -- Mar. 2025\\
+B.S. in Information and Communication Engineering \hfill Apr. 2019 -- Mar. 2023
+
+\section*{Selected Publications}
+\begingroup
+\setlength{\parskip}{3pt}
+\publication{https://arxiv.org/abs/2502.03696}
+  {Cascaded Learned Bloom Filter for Optimizing Model-Filter Size Balance and Fast Rejection}
+  {SIGMOD 2027}
+  {\textbf{Atsuki Sato} and Yusuke Matsui \hfill \textit{Accepted}}
+
+\publication{https://link.springer.com/article/10.1007/s00778-026-01011-4}
+  {Fast Construction of Partitioned Learned Bloom Filter with Theoretical Guarantees}
+  {The VLDB Journal 2026}
+  {\textbf{Atsuki Sato} and Yusuke Matsui}
+
+\publication{https://openreview.net/forum?id=YUmVxjMhpm}
+  {Index2Sort: Sorting Algorithm Using Static Index Structure}
+  {TMLR 2026}
+  {\textbf{Atsuki Sato} and Yusuke Matsui}
+
+\publication{https://arxiv.org/abs/2603.00537}
+  {Mathematical Foundations of Poisoning Attacks on Linear Regression over Cumulative Distribution Functions}
+  {SIGMOD 2026}
+  {\textbf{Atsuki Sato}, Martin Aum{\"u}ller, and Yusuke Matsui}
+
+\publication{https://openreview.net/forum?id=wVkb8WHbvR}
+  {PCF Learned Sort: a Learning Augmented Sort Algorithm with $\mathcal{O}(n \log \log n)$ Expected Complexity}
+  {TMLR 2025}
+  {\textbf{Atsuki Sato} and Yusuke Matsui \hfill \textit{Featured Certification, presented at} \textbf{ICLR 2026}}
+
+\publication{https://proceedings.neurips.cc/paper_files/paper/2023/hash/7b2e844c52349134268e819a9b56b9e8-Abstract-Conference.html}
+  {Fast Partitioned Learned Bloom Filter}
+  {NeurIPS 2023}
+  {\textbf{Atsuki Sato} and Yusuke Matsui \hfill \textit{Poster}}
+
+\publication{https://webchorearena.github.io/}
+  {WebChoreArena: Evaluating Web Browsing Agents on Realistic Tedious Web Tasks}
+  {COLM 2026}
+  {Atsuyuki Miyai, Zaiying Zhao, Kazuki Egashira, \textbf{Atsuki Sato}, Tatsumi Sunada, Shota Onohara, Hiromasa Yamanishi,\\
+   \hspace*{1em}Mashiro Toyooka, Kunato Nishina, Ryoma Maeda, Kiyoharu Aizawa, and Toshihiko Yamasaki}
+\endgroup
+
+\section*{Research Experience}
+\textbf{Matsui Lab, The University of Tokyo} \quad\textit{Graduate Researcher} \hfill Apr. 2023 -- Present
+\begin{itemize}
+\item Designed a cascaded learned Bloom filter that optimizes memory allocation between models and filters for faster rejection.
+\item Developed fast PLBF\#, which builds partitioned learned Bloom filters in $\mathcal{O}(Nk\log k)$ time, up to $871\times$ faster than PLBF.
+\item Proved that PCF Learned Sort runs in $\mathcal{O}(n \log \log n)$ expected time under mild distributional assumptions.
+\item Characterized optimal single-point attacks on linear regression over CDFs and bounded the impact of multi-point poisoning.
+\end{itemize}
+
+\section*{Industry Experience}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllr@{}}
+\textbf{estie, Inc.} & \textit{Software Engineer Intern} & Automated real estate workflows using LLMs & Tokyo, Japan, Jan. 2025\\
+\textbf{Fixstars Corporation} & \textit{Software Engineer Intern} & Evaluated quantized vision models on Jetson & Tokyo, Japan, Jul. 2024\\
+\textbf{Recruit Co., Ltd.} & \textit{Data Specialist Intern} & Improved matching infrastructure and cut costs & Tokyo, Japan, Nov. 2023\\
+\textbf{GMO Inc.} & \textit{Software Engineer Intern} & Analyzed and improved ad selection models & Tokyo, Japan, Sep. 2023\\
+\textbf{teamLab Inc.} & \textit{Software Engineer Intern} & Built the frontend for a queueing analysis app & Tokyo, Japan, Feb. 2022
+\end{tabular*}
+
+\section*{Awards and Honors}
+\href{https://ibisml.org/ibis2026/awards/}{\textbf{IBIS} Excellent Student Presentation Award} for work on poisoning attacks on linear regression over CDFs \hfill 2026\\
+\href{https://openreview.net/forum?id=wVkb8WHbvR}{\textbf{TMLR} Featured Certification} for PCF Learned Sort \hfill 2025\\
+Department Chair's Award for Master's Thesis, The University of Tokyo \hfill 2025\\
+\href{https://www.ieice.org/eng_r/awards/2023/young_researchers_award.html}{\textbf{IEICE} Young Researcher's Award} for Fast Partitioned Learned Bloom Filter \hfill 2023\\
+Best Bachelor's Thesis Award, The University of Tokyo \hfill 2023\\
+Best Performance Award, Statistics Certificate Grade 1, Applied Statistics \hfill 2023
+
+\section*{Research Funding}
+\href{https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-25KJ0754/}{\textbf{Grant-in-Aid for JSPS Fellows (DC1)}, JSPS KAKENHI 25KJ0754}, Principal Investigator \hfill Apr. 2025 -- Mar. 2028
+
+\section*{Software and Skills}
+\textbf{Open-source software}\quad
+\href{https://github.com/atsukisato/CascadedLBF}{Cascaded Learned Bloom Filter},
+\href{https://github.com/atsukisato/FastPLBF}{Fast Partitioned Learned Bloom Filter},
+\href{https://github.com/atsukisato/PCF_Learned_Sort}{PCF Learned Sort}\\
+\textbf{Programming}\quad C++, Python, and frontend web development
+
+\end{document}
